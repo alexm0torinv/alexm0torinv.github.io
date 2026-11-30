@@ -1,0 +1,1 @@
+import{j as o}from"./radix-vendor-D4H5DMif.js";import{c as s}from"./index-DMs_LLqm.js";function m({protein:r,fat:t,carbs:a,className:n}){return o.jsxs("span",{className:s("whitespace-nowrap tabular-nums text-muted-foreground",n),children:["Б ",Math.round(r)," · Ж ",Math.round(t)," · У ",Math.round(a)]})}export{m as M};
